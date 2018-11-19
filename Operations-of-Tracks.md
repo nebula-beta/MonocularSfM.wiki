@@ -24,10 +24,10 @@
 
 ## Filter
 `FilterPoint3DWithSmallTriangulationAngle`，
-遍历`Track`中的2D点，对重投影误差不满足的2D点进行删除。
+遍历`Track`中的2D点，对重投影误差大于`filter_reproj_max_error`的2D点进行删除。
 
 `FilterPoint3DWithLargeReprojectionError`，
-遍历`Track`中的2D点对，只要有1个2D点对的角度满足要求，那么就不删除该`Track`.
+遍历`Track`中的2D点对，只要有1个2D点对的角度大于`filter_tri_min_angle`，那么就不删除该`Track`.
 
 
 
@@ -36,7 +36,7 @@
 
 `merge_reproj_max_error = 4.0`
 
-`filter_reproj_max_errro = 4.0`
+`filter_reproj_max_error = 4.0`
 
 `filter_tri_min_angle = 1.5`
 
