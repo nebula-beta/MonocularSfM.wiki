@@ -5,9 +5,11 @@
 
 ## Initial Model Selection
 
-ORB-SLAM是分别使用两个模型来进行估计，然后那个哪个内点数多，那么就用哪个模型。
+ORB-SLAM是分别使用两个模型来进行估计，然后那个哪个内点数多，那么就用哪个模型.
 
-COLMAP则是也是用来多个模型，然后怎么判断来着？？
+COLMAP则是也是用来多个模型，估计出内点数后，然后怎么判断来着？？
+
+COLMAP的比较复杂，还是先使用ORB-SLAM的初始化方式好了.
 
 ## Initial Success Criteria
 首先，用于初始化的图像对之间的匹配的数量要大于一定的阈值`init_min_num_inlier`.
