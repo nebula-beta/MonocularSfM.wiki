@@ -37,7 +37,7 @@ RANSAC得到3D点后, 遍历所有的2D点匹配对，若其中有一对2D点匹
 
 `abs_pose_min_num_inlier = 30`
 
-`abs_pose_ransac_confidence = 0.999`  # P3P时，若RANSAC太早结束，那么会导致不好的位姿
+`abs_pose_ransac_confidence = 0.9999`  # P3P时，若RANSAC太早结束，那么会导致不好的位姿
 
 `abs_pose_max_error = 12.0`
 
